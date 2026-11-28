@@ -1,21 +1,31 @@
 <img src="banner.png" width="100%">
 
-Hewo! I am WlD, a smol software engineer that loves messing with tech stuff. Feel free to come along.
+RASPBERRY!!! I am WlD,I like technology and computers.
 
 ```toml
-name = "WlD"
+name = "WLD"
 
 [self]
-drink = "tepache 🍍"
-icon = "🥐"
+
+age = 18
+
+locale "es-ES"
+
+drink = "Cappuccino”
+
+icon = "🍪"
 
 [langs]
-fav = "Python"
-most_used = "Python"
+
+fav "C"
+
+most_used = "Java"
 
 [os]
+
 kernel = "linux"
-flavor = "void"
+
+flavor "Void"
 ```
 
 ## Skills

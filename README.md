@@ -1,6 +1,6 @@
 <img src="banner.png" width="100%">
 
-RASPBERRY!!! I am WlD,I like technology and computers.
+RASPBERRY!!! I am WlD, I run Linux (Void btw) and I like technology and computers.
 
 ```toml
 name = "WLD"

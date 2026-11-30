@@ -4,8 +4,6 @@ RASPBERRY!!! I am WlD, I run Linux (Void btw) and I like technology and computer
 
 ![WlD logo animation](assets/intro.gif)
 
-[Ver el video completo (mp4)](assets/intro.mp4)
-
 ```toml
 name = "WLD"
 

@@ -30,6 +30,16 @@ kernel = "linux"
 flavor "Void"
 ```
 
+## Proyectos
+
+- [termi](https://github.com/WLDluv-stack/termi) — Globo terráqueo 3D interactivo en la terminal, en Python puro.
+- [clitd](https://github.com/WLDluv-stack/clitd) — Simulador ASCII de lluvia, nieve y fuego en la terminal.
+- [larpmx](https://github.com/WLDluv-stack/larpmx) — Dashboard TUI 2×2: reproductor, visualizador cava, reloj y monitor.
+- [ash-crypt-roguelike](https://github.com/WLDluv-stack/ash-crypt-roguelike) — Roguelike ASCII por turnos para la terminal.
+- [cajeta-dotfiles](https://github.com/WLDluv-stack/cajeta-dotfiles) — Dotfiles de terminal: zsh + Powerlevel10k + Kitty + Neovim.
+- [sway-void-dotfiles](https://github.com/WLDluv-stack/sway-void-dotfiles) — Dotfiles de Void Linux: Sway + Waybar + fuzzel + zsh.
+- [wallpapers](https://github.com/WLDluv-stack/wallpapers) — Colección de fondos de pantalla.
+
 ## Skills
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)

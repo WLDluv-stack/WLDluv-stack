@@ -55,6 +55,10 @@ flavor "Void"
 ![Terminal](https://img.shields.io/badge/Terminal-000000?style=for-the-badge&logo=gnometerminal&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
 
+## Most used languages
+
+![Most used languages](assets/languages.svg)
+
 - - -
 
 ![FamiTracker](https://img.shields.io/badge/FamiTracker-E63946?style=for-the-badge)

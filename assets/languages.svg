@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="240" viewBox="0 0 520 240" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">
+<circle cx="140" cy="120" r="78" fill="none" stroke="#dea584" stroke-width="36" stroke-dasharray="157.74 332.35" stroke-dashoffset="-0.00" transform="rotate(-90 140 120)"/>
+<circle cx="140" cy="120" r="78" fill="none" stroke="#89e051" stroke-width="36" stroke-dasharray="154.61 335.48" stroke-dashoffset="-159.74" transform="rotate(-90 140 120)"/>
+<circle cx="140" cy="120" r="78" fill="none" stroke="#3572A5" stroke-width="36" stroke-dasharray="138.64 351.45" stroke-dashoffset="-316.35" transform="rotate(-90 140 120)"/>
+<circle cx="140" cy="120" r="78" fill="none" stroke="#7b8cde" stroke-width="36" stroke-dasharray="13.61 476.48" stroke-dashoffset="-456.98" transform="rotate(-90 140 120)"/>
+<circle cx="140" cy="120" r="78" fill="none" stroke="#8b949e" stroke-width="36" stroke-dasharray="15.50 474.59" stroke-dashoffset="-472.59" transform="rotate(-90 140 120)"/>
+<rect x="275" y="50" width="14" height="14" rx="3" fill="#dea584"/>
+<text x="299" y="62" font-size="16" fill="#8b949e">Rust</text>
+<text x="496" y="62" font-size="16" fill="#8b949e" text-anchor="end">32.6%</text>
+<rect x="275" y="86" width="14" height="14" rx="3" fill="#89e051"/>
+<text x="299" y="98" font-size="16" fill="#8b949e">Shell</text>
+<text x="496" y="98" font-size="16" fill="#8b949e" text-anchor="end">32.0%</text>
+<rect x="275" y="122" width="14" height="14" rx="3" fill="#3572A5"/>
+<text x="299" y="134" font-size="16" fill="#8b949e">Python</text>
+<text x="496" y="134" font-size="16" fill="#8b949e" text-anchor="end">28.7%</text>
+<rect x="275" y="158" width="14" height="14" rx="3" fill="#7b8cde"/>
+<text x="299" y="170" font-size="16" fill="#8b949e">Lua</text>
+<text x="496" y="170" font-size="16" fill="#8b949e" text-anchor="end">3.2%</text>
+<rect x="275" y="194" width="14" height="14" rx="3" fill="#8b949e"/>
+<text x="299" y="206" font-size="16" fill="#8b949e">Other</text>
+<text x="496" y="206" font-size="16" fill="#8b949e" text-anchor="end">3.6%</text>
+</svg>

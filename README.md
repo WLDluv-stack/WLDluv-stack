@@ -32,12 +32,13 @@ flavor "Void"
 
 ## Proyectos
 
+- [pack](https://github.com/WLDluv-stack/pack) — Extractor de archivos sin sorpresas en Rust: inspecciona, protege y extrae zip/tar de forma segura.
+- [super-cava](https://github.com/WLDluv-stack/super-cava) — Visualizador de audio para la terminal en Rust: 5 modos, 8 temas, PipeWire/PulseAudio.
 - [termi](https://github.com/WLDluv-stack/termi) — Globo terráqueo 3D interactivo en la terminal, en Python puro.
 - [clitd](https://github.com/WLDluv-stack/clitd) — Simulador ASCII de lluvia, nieve y fuego en la terminal.
-- [larpmx](https://github.com/WLDluv-stack/larpmx) — Dashboard TUI 2×2: reproductor, visualizador cava, reloj y monitor.
-- [ash-crypt-roguelike](https://github.com/WLDluv-stack/ash-crypt-roguelike) — Roguelike ASCII por turnos para la terminal.
-- [cajeta-dotfiles](https://github.com/WLDluv-stack/cajeta-dotfiles) — Dotfiles de terminal: zsh + Powerlevel10k + Kitty + Neovim.
-- [sway-void-dotfiles](https://github.com/WLDluv-stack/sway-void-dotfiles) — Dotfiles de Void Linux: Sway + Waybar + fuzzel + zsh.
+- [niri-monocromo-dotfiles](https://github.com/WLDluv-stack/niri-monocromo-dotfiles) — Dotfiles de Niri monocromo para Arch: Niri + Waybar + fuzzel + kitty + zsh.
+- [super-sway-dotifiles](https://github.com/WLDluv-stack/super-sway-dotifiles) — Dotfiles para sway compatible con Void y Fedora: Sway + Waybar + fuzzel + zsh.
+- [te-dotfiles-terminal](https://github.com/WLDluv-stack/te-dotfiles-terminal) — Dotfiles de terminal: zsh + Powerlevel10k + Kitty + Neovim.
 - [wallpapers](https://github.com/WLDluv-stack/wallpapers) — Colección de fondos de pantalla.
 
 ## Skills
